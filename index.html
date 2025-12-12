@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pierde 3 kg en 21 días sin gimnasio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+            font-weight: 800;
+        }
+        
+        .hero .subtitle {
+            font-size: 1.5em;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+        
+        .hero .cta-button {
+            background: #ff6b6b;
+            color: white;
+            padding: 20px 50px;
+            font-size: 1.3em;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: bold;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            transition: transform 0.3s;
+        }
+        
+        .hero .cta-button:hover {
+            transform: translateY(-3px);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+        
+        .section {
+            margin-bottom: 80px;
+        }
+        
+        .section h2 {
+            font-size: 2.5em;
+            text-align: center;
+            margin-bottom: 50px;
+            color: #667eea;
+        }
+        
+        .benefits {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .benefit-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        
+        .benefit-card .icon {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+        
+        .benefit-card h3 {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            color: #667eea;
+        }
+        
+        .testimonials {
+            background: #f8f9fa;
+            padding: 60px 20px;
+        }
+        
+        .testimonial-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+        }
+        
+        .testimonial-card .name {
+            font-weight: bold;
+            color: #667eea;
+            margin-top: 15px;
+        }
+        
+        .program-content {
+            background: white;
+        }
+        
+        .week {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+        }
+        
+        .week h3 {
+            color: #667eea;
+            font-size: 1.8em;
+            margin-bottom: 15px;
+        }
+        
+        .week ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .week li {
+            padding: 10px 0;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        .week li:before {
+            content: "✓ ";
+            color: #51cf66;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        
+        .price-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+        
+        .price-box {
+            background: white;
+            color: #333;
+            padding: 50px;
+            border-radius: 20px;
+            max-width: 600px;
+            margin: 0 auto;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+        
+        .price-box .old-price {
+            text-decoration: line-through;
+            color: #999;
+            font-size: 1.5em;
+        }
+        
+        .price-box .new-price {
+            font-size: 4em;
+            color: #667eea;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+        
+        .guarantee {
+            background: #fff3cd;
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        
+        .guarantee h3 {
+            color: #856404;
+            font-size: 2em;
+            margin-bottom: 15px;
+        }
+        
+        .faq {
+            margin-top: 60px;
+        }
+        
+        .faq-item {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+        
+        .faq-item h4 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 1.3em;
+        }
+        
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <h1>🔥 Pierde 3 kg en 21 días sin gimnasio</h1>
+        <p class="subtitle">El método comprobado para transformar tu cuerpo desde casa, sin dietas extremas ni equipamiento costoso</p>
+        <button class="cta-button" onclick="scrollToPricing()">¡QUIERO EMPEZAR AHORA!</button>
+    </div>
+
+    <div class="container">
+        <div class="section">
+            <h2>¿Estás cansado de...?</h2>
+            <div class="benefits">
+                <div class="benefit-card">
+                    <div class="icon">😩</div>
+                    <h3>Dietas Imposibles</h3>
+                    <p>Que te dejan con hambre y mal humor todo el día</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="icon">💸</div>
+                    <h3>Gimnasios Caros</h3>
+                    <p>Que no usas y siguen cobrando mensualidades</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="icon">⏰</div>
+                    <h3>Falta de Tiempo</h3>
+                    <p>Rutinas que requieren horas que no tienes</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>✨ Con Este Programa VAS A...</h2>
+            <div class="benefits">
+                <div class="benefit-card">
+                    <div class="icon">⚡</div>
+                    <h3>Perder Peso Real</h3>
+                    <p>3 kg en solo 21 días con un método sostenible y saludable</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="icon">🏠</div>
+                    <h3>Entrenar en Casa</h3>
+                    <p>Rutinas de 20-30 minutos sin equipamiento</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="icon">🍽️</div>
+                    <h3>Comer Rico</h3>
+                    <p>Recetas deliciosas y planes alimenticios flexibles</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="icon">📱</div>
+                    <h3>Seguimiento Diario</h3>
+                    <p>Sistema paso a paso que te guía cada día</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="icon">💪</div>
+                    <h3>Aumentar Energía</h3>
+                    <p>Sentirte más activo y motivado desde la semana 1</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="icon">🎯</div>
+                    <h3>Crear Hábitos</h3>
+                    <p>Aprende a mantener resultados a largo plazo</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="testimonials">
+        <div class="container">
+            <h2>💬 Lo Que Dicen Nuestros Estudiantes</h2>
+            <div class="testimonial-card">
+                <p>"Perdí 3.5 kg en los 21 días. Lo mejor es que no pasé hambre y las rutinas son súper prácticas. ¡Totalmente recomendado!"</p>
+                <p class="name">- María García, 34 años</p>
+            </div>
+            <div class="testimonial-card">
+                <p>"Soy mamá de dos niños y pensé que no tendría tiempo. Las rutinas de 20 minutos fueron perfectas. Perdí 2.8 kg y me siento genial."</p>
+                <p class="name">- Laura Rodríguez, 29 años</p>
+            </div>
+            <div class="testimonial-card">
+                <p>"No creía que funcionara sin ir al gym, pero aquí estoy 3.2 kg menos y con muchísima más energía. El curso está muy bien estructurado."</p>
+                <p class="name">- Carlos Méndez, 41 años</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="section program-content">
+            <h2>📋 Contenido del Programa</h2>
+            
+            <div class="week">
+                <h3>Semana 1: Fundamentos y Activación</h3>
+                <ul>
+                    <li>Día 1-2: Evaluación inicial y preparación mental</li>
+                    <li>Día 3-4: Introducción a la alimentación consciente</li>
+                    <li>Día 5-7: Primeras rutinas de movimiento (20 min/día)</li>
+                    <li>Bonus: Guía de compras inteligentes</li>
+                </ul>
+            </div>
+            
+            <div class="week">
+                <h3>Semana 2: Aceleración y Consistencia</h3>
+                <ul>
+                    <li>Día 8-10: Intensificación de rutinas (25 min/día)</li>
+                    <li>Día 11-12: Recetas rápidas y nutritivas</li>
+                    <li>Día 13-14: Gestión de antojos y motivación</li>
+                    <li>Bonus: Plan de comidas semanal personalizable</li>
+                </ul>
+            </div>
+            
+            <div class="week">
+                <h3>Semana 3: Consolidación y Resultados</h3>
+                <ul>
+                    <li>Día 15-17: Rutinas avanzadas adaptadas (30 min/día)</li>
+                    <li>Día 18-19: Optimización de hábitos</li>
+                    <li>Día 20-21: Evaluación final y plan de mantenimiento</li>
+                    <li>Bonus: Estrategias para mantener resultados</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>🎁 Incluye GRATIS:</h2>
+            <div class="benefits">
+                <div class="benefit-card">
+                    <h3>📊 Tracker de Progreso</h3>
+                    <p>Plantillas descargables para medir tu avance</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>🍳 50 Recetas</h3>
+                    <p>Libro digital con comidas deliciosas y saludables</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>🎥 Videos HD</h3>
+                    <p>Demostraciones de todos los ejercicios</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>📱 Acceso Móvil</h3>
+                    <p>Disponible 24/7 en cualquier dispositivo</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="price-section" id="pricing">
+        <h2 style="color: white; margin-bottom: 30px;">🚀 Únete Hoy</h2>
+        <div class="price-box">
+            <p class="old-price">$197</p>
+            <p class="new-price">$47</p>
+            <p style="font-size: 1.2em; margin-bottom: 30px;">Oferta de lanzamiento - Precio normal $197</p>
+            <button class="cta-button" onclick="alert('Integrar con tu plataforma de pago')">ACCESO INMEDIATO</button>
+            <p style="margin-top: 20px; color: #666;">🔒 Pago seguro • Acceso instantáneo</p>
+        </div>
+        
+        <div class="guarantee">
+            <h3>✅ Garantía de 30 Días</h3>
+            <p>Si no ves resultados en los primeros 21 días, te devolvemos el 100% de tu dinero. Sin preguntas. Sin complicaciones.</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="faq">
+            <h2>❓ Preguntas Frecuentes</h2>
+            
+            <div class="faq-item">
+                <h4>¿Necesito experiencia previa?</h4>
+                <p>No, el programa está diseñado para todos los niveles. Comenzamos desde cero y avanzamos progresivamente.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h4>¿Necesito comprar equipamiento?</h4>
+                <p>No necesitas nada. Todas las rutinas usan el peso corporal y se pueden hacer en cualquier espacio pequeño de tu casa.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h4>¿Cuánto tiempo necesito al día?</h4>
+                <p>Entre 20-30 minutos para el ejercicio, más el tiempo normal de preparar tus comidas (que serán recetas rápidas).</p>
+            </div>
+            
+            <div class="faq-item">
+                <h4>¿Es seguro perder 3 kg en 21 días?</h4>
+                <p>Sí, es una pérdida de peso saludable y sostenible (aproximadamente 0.5 kg por semana), respaldada por principios nutricionales y de ejercicio seguros.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h4>¿Qué pasa después de los 21 días?</h4>
+                <p>Incluimos un plan de mantenimiento para que conserves tus resultados y puedas continuar mejorando si lo deseas.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h4>¿Cuándo tengo acceso al curso?</h4>
+                <p>Inmediatamente después de la compra. Recibes acceso instantáneo a todo el contenido.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="price-section">
+        <h2 style="color: white; margin-bottom: 20px;">¿Listo para Transformarte?</h2>
+        <p style="font-size: 1.3em; margin-bottom: 30px; opacity: 0.9;">Únete a los cientos de personas que ya están logrando resultados</p>
+        <button class="cta-button" onclick="alert('Integrar con tu plataforma de pago')">EMPEZAR MI TRANSFORMACIÓN</button>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Pierde 3kg en 21 días. Todos los derechos reservados.</p>
+        <p style="margin-top: 10px;">Términos y Condiciones | Política de Privacidad | Contacto</p>
+    </footer>
+
+    <script>
+        function scrollToPricing() {
+            document.getElementById('pricing').scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
